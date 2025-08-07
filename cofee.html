@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitho Coffee</title>
+    <!--Style sheet starts-->
+    <style>
+        .backgroundcolor{
+            background-color: #6F4E37;
+            height:100vh;
+        }
+
+        .navbar {
+            text-align: center;
+            background-color: #1C352D;
+
+
+        }
+
+        .navbar-content {
+            display: flex;
+            justify-content: space-between;
+
+
+        }
+
+        li {
+            list-style: none;
+            display: inline-block;
+            padding-right: 20px;
+            padding-top: 10px;
+
+
+
+
+        }
+
+        li a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+
+
+        }
+
+        .logo {
+            color: white;
+            padding-left: 30px;
+            font-size: 20px;
+        }
+
+        header {
+            font-family: monospace;
+        }
+
+        .history {
+            color: white;
+        }
+
+        .content1 {
+            color: white;
+            padding-left: 350px;
+            padding-top: 100px;
+            font-family: monospace;
+            font-size: 60px;
+        }
+
+        .content2 {
+            color: white;
+            padding-left: 540px;
+            font-family: monospace;
+            font-size: 30px;
+
+
+        }
+
+        .pcontent {
+            padding-left: 300px;
+            text-align: center;
+        }
+
+        .imggg {
+            display: flex;
+        }
+
+        .buto {
+            padding-left: 45%;
+         
+        }
+
+        #buto1 {
+            padding: 15px;
+            margin-left: 1cm;
+            text-orientation:sideways-right;
+            border-radius: 20px;
+            width: 150px;
+            background-color:brown;
+            color:white;
+            font-size: 15px;
+            font-weight: 400;
+            border: 2px solid blanchedalmond;
+            cursor: pointer;
+            transition: 0.5s;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+
+        }
+
+        #buto1::before{
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: rgb(29, 251, 255);
+            transition: 0.5s;
+            z-index: -1;
+
+        }
+
+        #buto1:hover::before{
+            width: 100%;
+        }
+        #buto1:hover{
+            color: #1C352D;
+
+        }
+        #buto2 {
+            padding: 14px;
+            margin-right: 1cm;
+            border-radius: 20px;
+            width: 120px;
+            font-size: 15px;
+            color: white;
+            background-color: brown;
+            border: 2px solid blanchedalmond;
+            position: relative;
+            cursor: pointer;
+            z-index: 1;
+            overflow: hidden;
+            transition: 0.5s;
+        }
+
+        #buto2::before{
+            content: "";
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background:rgb(29, 251, 255);
+            position: absolute;
+            z-index: -1;
+            transition: 0.5s;
+        }
+
+        #buto2:hover::before{
+            width: 100%;
+        }
+
+        #buto2:hover{
+            color: #1C352D;;
+        }
+
+        .img1{
+            
+           border-radius: 20px;
+           margin-left: 17%;
+           margin-top: 3%;
+        
+        }
+
+        .makids{
+            color: black;
+            padding-top: 4%;
+            background-color: rgb(211, 204, 204);
+        }
+        .bhiu{
+            padding-left: 24%;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .makids h1{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 900;
+            padding-left: 25%;
+            color: rgb(44, 40, 36);
+            font-size: 40px;
+        }
+
+        .pheww{
+            padding-left:23%;
+        }
+        .img2{
+            border-radius: 20px;
+           margin-left: 17%;
+           margin-top: 3%;
+
+        }
+
+        .p2{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            padding-left: 25%;
+        }
+    </style>
+    <!--Style sheet ends-->
+</head>
+
+<body>
+
+    <!--Header section started-->
+    <div class="backgroundcolor">
+    <header>
+        <section>
+            <nav class="navbar">
+                <div class="navbar-content">
+                    <div class="logo">
+                        <h1>CoffeeStory</h1>
+                    </div>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Price</a></li>
+                        <li><a href="#">Special</a></li>
+                        <li><a href="#">Contact Us</a></li>
+
+                    </ul>
+                </div>
+            </nav>
+    </header>
+    <!--Header section ended-->
+    </section>
+
+    <div class="imggg">
+        <div class="textpart">
+            <h1 class="content1">
+                Welcome to CoffeeStory
+            </h1>
+
+            <h2 class="content2">
+                History of Coffee
+            </h2>
+
+            <section>
+                <main class="history">
+                    <p class="pcontent">
+                        The history of coffee is a bit of a delicious mystery.
+                        We don’t have official documentation to confirm exactly
+                        who discovered coffee trees for the first time, or who
+                        invented coffee as the beverage we know today. However,
+                        we do have colorful legends we can use to piece together
+                        a rich tapestry of coffee history—and follow coffee’s
+                        journey across the globe.
+                    </p>
+                    <div class="buto">
+                        <button id="buto1">Explore Coffee</button> &nbsp; &nbsp;
+                        <button id="buto2">Buy now</button>
+                    </div>
+
+                </main>
+        </div>
+        <img src="ChatGPT_Image_Aug_6__2025__01_55_13_PM-removebg-preview.png" alt="">
+
+    </div>
+
+
+    </section>
+    </div>
+
+    <div class="makids">
+    <p class="bhiu">The history of coffee is a bit of a delicious mystery. We don’t have official documentation to confirm exactly who <br>discovered coffee trees for the first time, or who invented coffee as the beverage we know today. However, we do <br>have colorful legends we can use to piece together a rich tapestry of coffee history—and follow coffee’s journey <br>across the globe.</p>
+    <img src="https://www.aboutcoffee.org/wp-content/uploads/2024/10/hand-feeding-goats-coffee-cherries-1024x576.jpg" alt="" class="img1">
+    <h1>9<sup>th</sup> Century: Innovation on the <br> Ethiopian Plateau</h1>
+    <p class="pheww">According to legend, a goat herder named Kaldi was the first person who discovered coffee beans and their <br>benefits. Kaldi noticed that after his goats ate the cherries of a particular tree in the ancient coffee forests of the <br>Ethiopian plateau, they were so full of energy that they didn’t want to sleep at night. <br> <br>
+
+Kaldi reported his findings to the abbot of the local monastery, who struggled to stay awake during the long hours <br>of evening prayer. The abbot made a drink with the cherries and found that it kept him alert. In other words, <br>according to the story, the person who invented coffee did so for the most relatable reason possible. <br><br>
+
+After the abbot shared his discovery with the other monks at the monastery—sharing is caring, after all— <br>knowledge of the energizing berries began to spread, moving east.</p>
+<img src="https://www.aboutcoffee.org/wp-content/uploads/2024/10/The-coffee-shop-Cairo-David-Roberts-R.A.-cph-3g04056-1024x576.jpg" alt="" class="img2">
+<h1>15th-16th Centuries: Coffee Culture <br>Develops on the Arabian Peninsula</h1>
+<p class="p2">The business edition of coffee history began on the Arabian Peninsula, where people cultivated and traded coffee <br>for the first time. By the 15th century, coffee was being grown in what is now Yemen, and by the 16th century it <br>gained popularity in what we now know as Iran, Egypt, Syria, and Turkey.
+
+</p>
+
+<h3 style="padding-left: 25%; font-size: 28px;">
+    Wisdom in a cup
+</h3>
+<p style="padding-left: 25%;">At this time, you could drink coffee at home, but you might also go to one of the many public coffee houses, or <br> qahveh khaneh, that had started popping up in cities across the region now referred to as the Middle East. At <br> these thriving social hubs, you not only could sip your coffee and chat, but you could listen to music, watch <br> performances, play chess, and stay current on the news. In fact, coffee houses were so vital to the exchange of <br> information at the time that they were also known as “Schools of the Wise.” <br><br>The Arabian Peninsula attracted thousands of travelers each year, including those making the pilgrimage to the <br>holy city of Mecca. As these pilgrims traveled home, they spread the knowledge of these coffee houses and the <br> “wine of Araby” served there.</p>
+<img src="https://www.aboutcoffee.org/wp-content/uploads/2024/10/Interior-of-a-London-Coffee-house-17th-century-1024x576.jpg" alt="" style="border-radius: 20px; margin-left: 17%; margin-top: 3%;">
+        </div>
+    <!-- <footer style="padding-left: 40%; color: white; padding-top: 40px;" >&copy; Copyright By Sugal.D.Mgr</footer> -->
+
+</body>
+
+</html>
